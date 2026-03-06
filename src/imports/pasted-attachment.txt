@@ -1,0 +1,245 @@
+Competition: Build a High-Converting Landing Page for Affiliate Warehouse
+(Trade Procurement • Corporate Pricing Access • Price Tracking)
+Overview
+We are seeking a skilled designer/developer to build a single-page, conversion-focused landing page for Affiliate Warehouse.
+Affiliate Warehouse is a procurement support and price-monitoring service for Australian trade businesses (electricians, HVAC, solar, etc.).
+The purpose of this website is not e-commerce and not education-heavy.
+- The site exists to clearly explain what Affiliate Warehouse does, build trust, and convert visitors into qualified conversations via forms.
+
+What Affiliate Warehouse Does (Core Message)
+Affiliate Warehouse helps it Preferred contractors:
+Access corporate-level pricing tiers through collective purchasing volume
+Use existing wholesaler systems (no reselling, no bypassing)
+Track whether prices on repeat purchases have gone up or down over time
+Receive optional price-change notifications
+Only pay a fee when a verified discount is achieved
+This is a collaborative, wholesaler-safe model designed to improve efficiency for both contractors and suppliers buy narrowing where we buy as a whole nationally allowing us to collaboratively bulk buy together to achieve better pricing
+
+Primary Goal of the Landing Page
+Maximise high-intent conversions into the following three pathways:
+1) Preferred Contractor Applications
+Businesses that want to apply for access to Affiliate Warehouse accounts.
+2) Information / Call-Back Leads
+Businesses that want more information and a relationship-building call.
+3) Wholesaler Expressions of Interest
+Suppliers who want to understand or explore alignment with Affiliate Warehouse.
+- The page must clearly distinguish these three audiences and their forms.
+
+Target Audience
+Electrical contractors
+HVAC & air-conditioning businesses
+Solar installers
+Australian wholesalers (secondary audience)
+
+Tone & Positioning
+Clear, calm, professional
+Trade-friendly, no hype
+Trust-first and compliance-aware
+Explicitly wholesaler-safe
+Confident but conservative in claims
+
+Platform & Build Requirements
+WordPress
+One-page layout (desktop + mobile responsive)
+Fast-loading, mobile-first
+Clean trade aesthetic (not “startup-y”)
+Clear hierarchy and scannable sections
+Icons/infographics encouraged for “How It Works”
+Include instructions for editing text/images
+
+Mandatory Page Sections & Content
+1) Hero Section (Above the Fold)
+Headline:
+We Help Our preferred contractors Access Better Pricing — Transparently
+Subheadline:
+Collective buying power, price tracking, and corporate-level trade accounts — without lock-ins or obligations.
+Primary CTA:
+Apply to Become a Preferred Contractor
+Secondary Trust Line:
+No lock-ins • No discount = no charge • Optional price-change alerts
+
+2) How It Works (3–5 Steps)
+Must clearly communicate:
+Our Independent preferred contractors choose to participate together
+Rather than purchasing separately through individual accounts, preferred contractors may purchase through our national corporate accounts. Aggregated purchasing volumes may enable access to pricing structures typically available to larger operators, subject to supplier approval and terms.
+Contractors order as normal through Affiliate Warehouse-enabled wholesaler access
+Optional email alerts notify users when prices increase or decrease compared to prior purchases
+Pricing can be compared at any time against their original trade accounts
+
+3) Price Tracking & Notifications
+Must state clearly:
+System monitors pricing over time
+Optional notifications for price movements
+Supports quoting accuracy and cost control
+Improves visibility for repeat purchases
+
+4) Pricing Transparency & Comparison (Trust Section)
+Must include:
+As a preferred contractor you can simply do Side-by-side comparison with your existing trade accounts
+Same products, same suppliers, group leverage
+No obligation to use Affiliate Warehouse pricing if it’s not better
+
+5) Fees & Aligned Incentives
+Must state clearly:
+No discount → no charge
+When a discount is achieved →
+Affiliate Warehouse retains 1.1%
+Contractor keeps the remainder
+Fees billed monthly only on verified savings
+
+6) No Lock-Ins
+Must clearly state:
+No contracts
+No minimum spend
+No exclusivity
+Stop using at any time
+
+7) FAQ Section (Mandatory Questions)
+Include at minimum:
+What wholesaler accounts do I get access to?
+→ TradeZone, Ideal Electrical, Voltex
+How does Affiliate Warehouse make money?
+→ 1.1% of verified discount only
+Am I locked in?
+→ No
+How do I know pricing is improving?
+→ Compare against your original trade accounts
+Is this compliant with supplier systems?
+→ Yes — same backend access and traceability
+What if it stops being useful?
+→ Stop using it at any time
+How are better prices achieved?
+→ Aggregated purchasing volume across our independent preferred contractors nationally
+
+- Wholesaler Alignment & Industry-Safe Positioning (Critical)
+This section is mandatory and must be handled carefully.
+The landing page must not suggest:
+Circumventing wholesalers
+Undermining pricing structures
+Reselling goods
+Forcing discounts
+Instead, it must clearly state:
+Affiliate Warehouse operates within existing wholesaler systems and terms
+Pricing and availability are set solely by wholesalers
+No reselling or alteration of supplier terms
+All purchases remain:
+Job-coded
+Fully traceable
+Processed through normal wholesaler channels
+Participation is voluntary and non-exclusive
+Key framing:
+This is collaboration and efficiency — not disruption.
+If a wholesaler views the page, it should read as:
+“This improves efficiency and volume without undermining our systems.”
+
+- Collective Buying Explained (Contractor-Focused, Wholesaler-Safe)
+Must communicate:
+Independent Prefered contractors choosing to buy together
+Improved efficiency and visibility
+Access to pricing tiers via volume and consistency
+Benefits both contractors and suppliers
+
+Avoid aggressive language such as:
+“Forcing discounts”
+“Beating wholesalers”
+“Gaming pricing”
+
+8) Compliance & Ethics Section
+Must include:
+Procurement support and price-monitoring service
+No resale of goods
+No alteration of wholesaler terms
+Voluntary participation
+Transparent comparison encouraged
+
+9) Short Legal-Style Disclaimer
+Must include:
+Pricing and discounts set by wholesalers and subject to change
+No guaranteed savings on all products
+Larger or high-volume items typically see stronger results
+Savings vary by product, supplier, and market conditions
+Fees only apply where verifiable savings occur
+Non-exclusive and voluntary participation
+
+Forms & Conversion Requirements
+Form 1: Preferred Contractor Application
+Purpose: Fill in your details to become a Preferred Contractor
+Fields:
+Business Name
+Contact Name
+Mobile
+Email
+Integrate Calendly for call scheduling
+Form submissions go to: Submissions - my email address, supplied later
+
+After submit message:
+Thanks — your details have been received.
+We’ll review your application and call you at your scheduled time to walk through the Affiliate Warehouse onboarding process and answer any questions.
+
+Microcopy:
+“No discount, no charge.”
+“Compare pricing with your existing accounts anytime.”
+
+
+Form 2: Information / Call-Back Lead
+Short form for businesses that want more info before applying.
+Fields:
+Name
+Business
+Phone
+Email
+Integrate Calendly for call scheduling
+Form submissions go to: Submissions - my email address, supplied later
+
+After submit message:
+Thanks for booking in.
+We’ll review your details and give you a call at your selected time to walk you through how Affiliate Warehouse works and answer any questions.
+
+Microcopy:
+
+No discount, no charge
+
+You’re free to compare pricing against your current suppliers
+Microcopy:
+
+Form 3: Wholesaler Expression of Interest
+Simple, professional form for suppliers.
+Fields:
+Company name
+Contact name
+Email
+Phone
+Optional message
+
+Purpose: open compliant, relationship-led dialogue.
+Integrate Calendly for call scheduling
+Form submissions go to: Submissions - my email address, supplied later
+
+After submit message:
+Thanks — we’ve received your details.
+We’ll review the information provided and call you at your scheduled time to discuss the Affiliate Warehouse model and next steps.
+
+Reviews & Social Proof
+Include a reviews and star-rating function
+Placeholder testimonials acceptable (real content supplied later)
+
+What You Must Provide in Your Entry
+To be considered, submissions must include:
+Live preview link or shareable build
+Mobile screenshots
+Brief explanation of conversion choices
+Editable source files / WordPress access instructions
+
+Judging Criteria (How You Win)
+Clarity of value proposition
+Trust and compliance presentation
+Clean UI and mobile usability
+Conversion flow and CTA placement
+Speed and readability
+Correct inclusion of all mandatory sections
+
+Assets Provided to Winner
+Logo (if required)
+Brand colours (if required)
+Final domain & hosting details
+CRM / form destinations
